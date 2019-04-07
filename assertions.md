@@ -1,15 +1,16 @@
-# assertions
+### assertions
 * internal self checks
 * passes error if impossible conditions are met
 
-## disclaimers
+### disclaimers
 * Don't use for data validation
 * beware of asserts that never fail (i.e. tuples are truthy)
 
-## source
+### source
 * "Python Tricks The Book, A Buffet of Awesome Python Features"
 * Dan Bader
 
+### Examples
 ```python
 #example 1
 shoes = {'name': 'Fancy Shoes', 'price': 14900}
