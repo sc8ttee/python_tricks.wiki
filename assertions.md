@@ -1,4 +1,4 @@
-```
+```python
 ''' assertions
     - internal self checks
     - passes error if impossible conditions are met
