@@ -19,6 +19,7 @@ elif cond == 'y':
 else:
     assert False, ('impossible condition encountered')
 ```
+
 ### disclaimers
 * Don't use for data validation
 * beware of asserts that never fail (i.e. tuples are truthy)
