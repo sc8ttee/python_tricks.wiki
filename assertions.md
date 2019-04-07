@@ -1,8 +1,8 @@
-# Usage
+## Usage
 * internal self checks
 * passes error if impossible conditions are met
 
-# Examples
+## Examples
 ```python
 #example 1
 shoes = {'name': 'Fancy Shoes', 'price': 14900}
